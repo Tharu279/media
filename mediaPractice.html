@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    .page{
+      
+      
+      border:2px solid red;
+      display: flex;
+      
+      
+    }
+    .heading{
+      width: 100%;
+      
+      border: 2px solid black;
+    }
+    .paragragh{
+      width: 100%;
+      
+      border: 2px solid green;
+    }
+    .image-1{
+      
+    }
+    img{
+      width: 100%;
+      height: 100%;
+    }
+    @media (orientation: portrait){
+      .page{
+        background-color: black;
+        color: aliceblue;
+        flex-direction: column;
+      }
+    }
+    @media (orientation: landscape){
+      .page{
+        background-color: aqua;
+        color: blueviolet;
+        flex-direction: row;
+      }
+    }
+    
+    
+  </style>
+</head>
+
+<body>
+  <div class="page">
+    <div class="both">
+    <div class="heading">
+       <h1> this tharun </h1>
+    </div>
+    <div class="paragragh">
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Ratione commodi labore quidem voluptate? Quo officia omnis voluptatem dicta aliquid ut ipsam commodi, sequi odit. Ratione et voluptatibus debitis architecto molestiae! 
+    </div>
+    </div>
+  
+  <div class="image-1">
+    <img src="https://i.pinimg.com/originals/55/00/1f/55001f70da3dfd0364e01b2ec3bfe179.jpg" alt="">
+  </div>
+  </div>
+</body>
+</html>
